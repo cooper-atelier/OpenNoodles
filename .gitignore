@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+venv/
+
+# Environment
+.env
+.env.local
+
+# Build
+dist/
+build/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+
+.agent/
+.claude/
+CLAUDE.md
+PRD.md
+
